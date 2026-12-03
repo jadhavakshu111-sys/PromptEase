@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PromptEase</string>
+    <string name="nav_scripts">Scripts</string>
+    <string name="nav_record">Record</string>
+    <string name="nav_recordings">Recordings</string>
+    <string name="nav_settings">Settings</string>
+    <string name="new_script">New script</string>
+    <string name="new_folder">New folder</string>
+    <string name="empty_scripts_title">Your teleprompter stage is ready</string>
+    <string name="empty_scripts_subtitle">Write a script from scratch, import a .txt file, or draft one quickly with AI Write.</string>
+    <string name="ai_firebase_notice">Sample preview mode: Connect Firebase in AI Studio to generate live scripts with Gemini.</string>
+    <string name="local_storage_notice">All scripts, folders, and recordings are stored locally on your device. Uninstalling the app or clearing app data erases local scripts unless exported.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PromptEase",
+  "description": "Mobile teleprompter and video recording studio for creators with voice-activated scrolling, retake markers, audio cleanup, and AI script generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
